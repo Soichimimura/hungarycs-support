@@ -1852,6 +1852,18 @@ a { color: inherit; text-decoration: none; }
   margin-bottom: 0;
 }
 
+.faq-answer a {
+  color: #4A73C9;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  transition: color 0.15s ease;
+}
+
+.faq-answer a:hover {
+  color: var(--paprika);
+}
+
 @media (max-width: 640px) {
   .faq-item summary {
     font-size: 16px;
@@ -1877,4 +1889,106 @@ a { color: inherit; text-decoration: none; }
 
 .footer-privacy-link:hover {
   color: var(--paprika);
+}
+
+/* ==========================================================================
+   Lab partnership — hero badge and dedicated card
+   ========================================================================== */
+
+/* Hero kicker-style partnership line */
+.hero-partnership {
+  margin: 0 0 36px;
+  padding: 0;
+  font-family: var(--f-body);
+  font-size: 15px;
+  color: var(--ink-2);
+  display: inline-flex;
+  align-items: center;
+}
+
+.hero-partnership a {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 22px;
+  border: 1.5px solid var(--paprika);
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: all 0.2s ease;
+  box-shadow: 3px 3px 0 var(--paprika);
+}
+
+.hero-partnership a:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--paprika);
+  color: var(--paprika);
+}
+
+.hero-partnership-label {
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--paprika);
+  padding-right: 14px;
+  border-right: 1.5px solid var(--paprika);
+  font-variation-settings: "opsz" 14, "SOFT" 100;
+  font-weight: 700;
+}
+
+/* Lab card (replaces the old services preview block on index) */
+.lab-card {
+  margin-top: 40px;
+  padding: 40px;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--paprika);
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+@media (max-width: 720px) {
+  .lab-card {
+    padding: 32px 24px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+}
+
+.lab-card-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.lab-card-label {
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--paprika);
+  margin-bottom: 10px;
+  font-variation-settings: "opsz" 14, "SOFT" 100;
+}
+
+.lab-card-title {
+  font-family: var(--f-jp-display);
+  font-size: 26px;
+  font-weight: 500;
+  margin: 0 0 14px;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+
+.lab-card-desc {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--ink-2);
+  margin: 0 0 24px;
+  max-width: 62ch;
 }
